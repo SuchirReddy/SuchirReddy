@@ -83,7 +83,7 @@
       <polygon points="4,2 104,2 97,18 2,18" fill="#FF00FF" opacity="0.6" />
       <!-- Main Tag -->
       <polygon points="3,1 103,1 96,17 1,17" class="tag-bg" />
-      <text x="10" y="12" class="comic-label">VENTURE STUDIO</text>
+      <text x="10" y="12" class="comic-label">PRODUCT STUDIO</text>
     </g>
 
     <!-- RGB Split Glitch Title -->
