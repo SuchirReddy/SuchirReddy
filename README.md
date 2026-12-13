@@ -8,14 +8,12 @@
   </div>
   <br/>
 
-  <!-- 🚦 Tech Stack Header -->
+  <!-- HIDDEN: Tech Stack
   <img src="./stack-header.svg?v=2" alt="Tech Stack Header" width="98%" />
   <br/><br/>
-  
-  <!-- 🌆 City Skyline Billboards (Tech Stack) -->
   <img src="./skyline-stack.svg?v=3" alt="City Skyline Tech Stack Billboards" width="100%" />
-  
   <br/><br/>
+  -->
 
   <!-- Spiderweb Counters Header -->
   <div align="center">
@@ -33,13 +31,16 @@
   <div align="center">
     <img src="./ventures-header.svg?v=1" alt="Ventures Header" width="98%" />
     <br/><br/>
-    <a href="https://vyuhavarahi.in" target="_blank" rel="noopener noreferrer"><img src="./venture-vyuhavarahi.svg?v=3" alt="Vyuhavarahi" width="32%" /></a>
-    <a href="https://orlyn.in" target="_blank" rel="noopener noreferrer"><img src="./venture-orlyn.svg?v=3" alt="Orlyn AI Studio" width="32%" /></a>
-    <a href="https://nea.orlyn.in" target="_blank" rel="noopener noreferrer"><img src="./venture-neavoice.svg?v=3" alt="NeaVoice AI Voice" width="32%" /></a>
+    <a href="https://vyuhavarahi.in" target="_blank" rel="noopener noreferrer"><img src="./vyuhavarahi.png" alt="Vyuhavarahi" height="76" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://orlyn.in" target="_blank" rel="noopener noreferrer"><img src="./orlynnew.png" alt="Orlyn" height="74" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://nea.orlyn.in" target="_blank" rel="noopener noreferrer"><img src="./nea.PNG" alt="Nea" height="92" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://waitwhatnow.orlyn.in" target="_blank" rel="noopener noreferrer"><img src="./waitwhatnow.png" alt="WaitWhatNow" height="88" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://eternalr.com" target="_blank" rel="noopener noreferrer"><img src="./eternalr.png" alt="Eternalr" height="88" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://eternalr.org" target="_blank" rel="noopener noreferrer"><img src="./eternalrorgnoobg.png" alt="Eternalr.org" height="86" /></a>
   </div>
   <br/><br/>
 
-  <!-- 🚀 Deployed Project Cards -->
+  <!-- HIDDEN: Some of My Works & Top Secret
   <div align="center">
     <img src="./projects-header.svg?v=1" alt="Some of My Works Header" width="98%" />
     <br/><br/>
@@ -53,17 +54,17 @@
     <br/><br/>
     <img src="./project-secret.svg" alt="Top Secret: Private Commits" width="98%" />
   </div>
-  
   <br/><br/>
+  -->
   
   <!-- 📟 Telemetry Contact Display (Clickable Cards) -->
   <div align="center">
     <img src="./connect-header.svg?v=2" alt="Connect Here Header" width="98%" />
     <br/><br/>
-    <a href="https://vyuhavarahi.in" target="_blank" rel="noopener noreferrer"><img src="./contact-agency.svg?v=2" alt="Agency" width="24%" /></a>
+    <a href="https://eternalr.com" target="_blank" rel="noopener noreferrer"><img src="./contact-agency.svg?v=3" alt="Company" width="24%" /></a>
     <a href="https://suchir.aveils.in" target="_blank" rel="noopener noreferrer"><img src="./contact-portfolio.svg?v=2" alt="Portfolio" width="24%" /></a>
     <a href="https://linkedin.com/in/suchirreddy" target="_blank" rel="noopener noreferrer"><img src="./contact-linkedin.svg?v=2" alt="LinkedIn" width="24%" /></a>
-    <a href="mailto:workforsuchir@gmail.com" target="_blank" rel="noopener noreferrer"><img src="./contact-email.svg?v=2" alt="Email" width="24%" /></a>
+    <a href="mailto:suchir@eternalr.com" target="_blank" rel="noopener noreferrer"><img src="./contact-email.svg?v=3" alt="Email" width="24%" /></a>
   </div>
   
   <br/>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="100%">
+  <defs>
+    <!-- Subtle Studio Plaster Texture -->
+    <pattern id="studio-grid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#F4EFE6" stroke-width="0.6" opacity="0.05" />
+    </pattern>
+
+    <!-- Warm Shelf LED Glow -->
+    <linearGradient id="amber-led" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5A623" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#FFB84D" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#F5A623" stop-opacity="0.1" />
+    </linearGradient>
+
+    <!-- Electric Blue Neon Glow -->
+    <filter id="neon-blue" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <style>
+      .eyebrow { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; font-size: 11px; font-weight: 700; fill: #93C5FD; letter-spacing: 2px; text-transform: uppercase; }
+      .hero-title { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; font-size: 38px; font-weight: 900; fill: #F4EFE6; letter-spacing: 0.5px; }
+      .hero-accent { fill: #3B82F6; }
+      .bio-text { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; font-size: 15.5px; font-weight: 600; fill: #1E1B18; }
+      .section-label { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; font-size: 12px; font-weight: 800; fill: #FFB84D; letter-spacing: 2.5px; text-transform: uppercase; }
+      .pill-text { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; font-size: 12px; font-weight: 700; fill: #F4EFE6; letter-spacing: 1px; text-transform: uppercase; }
+      .pill-bg { fill: #25211D; stroke: #4A3E33; stroke-width: 1.5; transition: stroke 0.25s ease, fill 0.25s ease; }
+      .pill-group:hover .pill-bg { stroke: #3B82F6; fill: #1D283A; }
+      .blink-dot { animation: pulse-dot 2.4s ease-in-out infinite; }
+      @keyframes pulse-dot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Dark Studio Chassis -->
+  <rect x="6" y="6" width="588" height="428" rx="18" fill="#171513" stroke="#3A3129" stroke-width="2" />
+  <rect x="6" y="6" width="588" height="428" rx="18" fill="url(#studio-grid)" />
+
+  <!-- Top Warm Oak Floating Shelf Trim & Amber LED Strip -->
+  <rect x="30" y="22" width="540" height="6" rx="3" fill="#B88655" />
+  <rect x="40" y="28" width="520" height="3" rx="1.5" fill="url(#amber-led)" />
+
+  <!-- Status Pill -->
+  <g transform="translate(36, 48)">
+    <rect x="0" y="0" width="210" height="26" rx="13" fill="#1E293B" stroke="#3B82F6" stroke-width="1.2" />
+    <circle cx="16" cy="13" r="4" fill="#3B82F6" filter="url(#neon-blue)" class="blink-dot" />
+    <text x="28" y="17" class="eyebrow">STUDIO SESSION • ACTIVE</text>
+  </g>
+
+  <!-- Title -->
+  <text x="36" y="122" class="hero-title">HEY, <tspan class="hero-accent" filter="url(#neon-blue)">SUCHIR</tspan> HERE.</text>
+
+  <!-- Warm Cream Plaster Bio Card with Oak Offset Shadow -->
+  <g transform="translate(36, 146)">
+    <rect x="6" y="6" width="528" height="128" rx="12" fill="#8C6239" opacity="0.55" />
+    <rect x="0" y="0" width="528" height="128" rx="12" fill="#F4EFE6" stroke="#1E1B18" stroke-width="2.5" />
+    <!-- Subtle Studio Quote Accent Bar -->
+    <rect x="16" y="18" width="5" height="92" rx="2.5" fill="#1E6BFF" />
+    <text x="34" y="34" class="bio-text">
+      <tspan x="34" dy="0">I architect and build production-ready systems.</tspan>
+      <tspan x="34" dy="25">From concept to deployment, I focus on shipping</tspan>
+      <tspan x="34" dy="25">scalable software solutions and clean code</tspan>
+      <tspan x="34" dy="25">that drives impact and solves real problems.</tspan>
+    </text>
+  </g>
+
+  <!-- Core Focus Section -->
+  <g transform="translate(36, 308)">
+    <text x="0" y="0" class="section-label">CORE FOCUS</text>
+    <line x1="108" y1="-4" x2="528" y2="-4" stroke="#3A3129" stroke-width="1.5" />
+
+    <!-- Pill 1 -->
+    <g transform="translate(0, 18)" class="pill-group">
+      <rect x="0" y="0" width="256" height="40" rx="8" class="pill-bg" />
+      <circle cx="16" cy="20" r="4" fill="#3B82F6" />
+      <text x="30" y="24" class="pill-text">FULL-STACK ARCHITECTURE</text>
+    </g>
+
+    <!-- Pill 2 -->
+    <g transform="translate(272, 18)" class="pill-group">
+      <rect x="0" y="0" width="256" height="40" rx="8" class="pill-bg" />
+      <circle cx="16" cy="20" r="4" fill="#FFB84D" />
+      <text x="30" y="24" class="pill-text">PRODUCT ENGINEERING</text>
+    </g>
+
+    <!-- Pill 3 -->
+    <g transform="translate(0, 68)" class="pill-group">
+      <rect x="0" y="0" width="256" height="40" rx="8" class="pill-bg" />
+      <circle cx="16" cy="20" r="4" fill="#6BA353" />
+      <text x="30" y="24" class="pill-text">INTERFACE DESIGN</text>
+    </g>
+
+    <!-- Pill 4 -->
+    <g transform="translate(272, 68)" class="pill-group">
+      <rect x="0" y="0" width="256" height="40" rx="8" class="pill-bg" />
+      <circle cx="16" cy="20" r="4" fill="#3B82F6" />
+      <text x="30" y="24" class="pill-text">SYSTEM SCALING</text>
+    </g>
+  </g>
+</svg>

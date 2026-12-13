@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 56" width="100%" height="56">
+  <defs>
+    <linearGradient id="shelf-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="50%" stop-color="#FFB84D" />
+      <stop offset="100%" stop-color="#3A3129" stop-opacity="0.2" />
+    </linearGradient>
+    <filter id="blue-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .header-title { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; font-size: 18px; font-weight: 800; fill: #F4EFE6; letter-spacing: 2px; text-transform: uppercase; }
+    </style>
+  </defs>
+
+  <!-- Studio Badge Box -->
+  <rect x="4" y="6" width="222" height="42" rx="10" fill="#171513" stroke="#3A3129" stroke-width="1.5" />
+
+  <!-- Studio Condenser Mic Icon -->
+  <g transform="translate(22, 15)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="1" width="8" height="13" rx="4" fill="#1E293B" stroke="#60A5FA" stroke-width="1.8" filter="url(#blue-glow)" />
+    <path d="M 3 10 A 7 7 0 0 0 17 10" stroke="#FFB84D" stroke-width="1.8" />
+    <line x1="10" y1="17" x2="10" y2="22" stroke="#FFB84D" stroke-width="1.8" />
+    <line x1="6" y1="22" x2="14" y2="22" stroke="#FFB84D" stroke-width="1.8" />
+  </g>
+
+  <text x="54" y="33" class="header-title">CONNECT HERE</text>
+
+  <!-- Shelf LED Divider Line -->
+  <rect x="238" y="25" width="756" height="3" rx="1.5" fill="url(#shelf-glow)" />
+  <circle cx="992" cy="26.5" r="3" fill="#FFB84D" />
+</svg>

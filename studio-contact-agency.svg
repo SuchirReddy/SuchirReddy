@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 105" width="100%" height="105">
+  <defs>
+    <linearGradient id="oak-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8C6239" />
+      <stop offset="50%" stop-color="#C89B6E" />
+      <stop offset="100%" stop-color="#8C6239" />
+    </linearGradient>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; font-size: 11px; font-weight: 700; fill: #FFB84D; text-transform: uppercase; letter-spacing: 2px; }
+      .link { font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; font-size: 15.5px; font-weight: 700; fill: #F4EFE6; transition: fill 0.25s ease; }
+      .frame { fill: #171513; stroke: #3A3129; stroke-width: 2; transition: stroke 0.25s ease; }
+      svg:hover .frame { stroke: #3B82F6; }
+      svg:hover .link { fill: #60A5FA; }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="242" height="97" rx="12" class="frame" />
+
+  <!-- Studio Building / Spark Icon -->
+  <g transform="translate(22, 26)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="46" height="46" rx="10" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5" />
+    <polygon points="23,11 26,19 34,22 26,25 23,33 20,25 12,22 20,19" fill="#60A5FA" />
+  </g>
+
+  <g transform="translate(82, 43)">
+    <text x="0" y="0" class="title">AGENCY</text>
+    <text x="0" y="23" class="link">vyuhavarahi.in</text>
+  </g>
+
+  <rect x="22" y="92" width="206" height="3.5" rx="1.75" fill="url(#oak-bar)" />
+</svg>

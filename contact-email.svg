@@ -5,7 +5,7 @@
     </pattern>
     <style>
       .title { font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; font-size: 13px; font-weight: 600; fill: #00FFFF; text-transform: uppercase; letter-spacing: 2px; }
-      .link { font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; transition: fill 0.3s ease, transform 0.2s ease; transform-origin: center; }
+      .link { font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; transition: fill 0.3s ease, transform 0.2s ease; transform-origin: center; }
       svg:hover .link { fill: #00FFFF; transform: scale(1.05); }
       .core { transition: all 0.3s ease; }
       svg:hover .core { fill: #FFFFFF; filter: drop-shadow(0 0 8px #00FFFF); }
@@ -39,6 +39,6 @@
   <!-- Text -->
   <g transform="translate(95, 55)">
     <text x="0" y="-5" class="title">EMAIL</text>
-    <text x="0" y="22" class="link">workforsuchir@gmail.com</text>
+    <text x="0" y="22" class="link">suchir@eternalr.com</text>
   </g>
 </svg>
