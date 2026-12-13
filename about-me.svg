@@ -97,10 +97,10 @@
     <!-- Yellow Narrator Box -->
     <polygon points="0,0 490,-5 480,110 -10,115" class="box-border" />
     <text x="15" y="25" class="body-text">
-      <tspan x="15" dy="0">I architect and build production-ready systems.</tspan>
-      <tspan x="15" dy="26">From concept to deployment, I focus on shipping</tspan>
-      <tspan x="15" dy="26">scalable software solutions and clean code</tspan>
-      <tspan x="15" dy="26">that drives impact and solves real problems.</tspan>
+      <tspan x="15" dy="0">I am just a guy experimenting differnt things.</tspan>
+      <tspan x="15" dy="26">Exploring Different Domains and building things from scratch.</tspan>
+      <tspan x="15" dy="26">focused on creating more oppurtunities and impact</tspan>
+      <tspan x="15" dy="26">with my ventures and products and solving real world problems.</tspan>
     </text>
   </g>
 
