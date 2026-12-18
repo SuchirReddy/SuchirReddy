@@ -4,7 +4,7 @@
   <img src="./spiderman.svg?v=2" align="right" width="160" alt="Hanging Spider-Man" />
   <!-- Driver Intro & Podium Section (Borderless Side-by-Side) -->
   <div align="center">
-    <img src="./about-me.svg?v=2" alt="About Suchir" width="45%" />&nbsp;&nbsp;<img src="./spiderman-podium.svg?v=2" alt="Spider-Man Podium" width="25%" />
+    <img src="./about-me.svg?v=3" alt="About Suchir" width="45%" />&nbsp;&nbsp;<img src="./spiderman-podium.svg?v=2" alt="Spider-Man Podium" width="25%" />
   </div>
   <br/>
 

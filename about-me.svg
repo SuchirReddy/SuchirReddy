@@ -9,7 +9,7 @@
       .comic-title-shadow-cyan { font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', Impact, sans-serif; font-size: 44px; font-weight: 900; fill: #00FFFF; text-transform: uppercase; letter-spacing: 1px; animation: glitch-anim-1 2s infinite linear alternate-reverse; mix-blend-mode: screen; }
       .comic-title-shadow-red { font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', Impact, sans-serif; font-size: 44px; font-weight: 900; fill: #E23636; text-transform: uppercase; letter-spacing: 1px; animation: glitch-anim-2 3s infinite linear alternate-reverse; mix-blend-mode: screen; }
       
-      .body-text { font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', sans-serif; font-size: 16px; font-weight: 700; fill: #000000; line-height: 1.4; }
+      .body-text { font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', sans-serif; font-size: 13.5px; font-weight: 700; fill: #000000; }
       
       .subtitle { font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', Impact, sans-serif; font-size: 26px; font-weight: 800; fill: #FFFFFF; text-transform: uppercase; letter-spacing: 2px; }
       .pill-text { font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; text-transform: uppercase; letter-spacing: 1px; }
@@ -91,21 +91,23 @@
   </g>
   
   <!-- Body Paragraph inside a Narrator Box -->
-  <g transform="translate(45, 145) rotate(-1)">
+  <g transform="translate(42, 138) rotate(-1)">
     <!-- Drop Shadow -->
-    <polygon points="5,5 495,0 485,115 -5,120" fill="#E23636" opacity="0.6" />
+    <polygon points="5,5 510,0 500,149 -5,154" fill="#E23636" opacity="0.6" />
     <!-- Yellow Narrator Box -->
-    <polygon points="0,0 490,-5 480,110 -10,115" class="box-border" />
-    <text x="15" y="25" class="body-text">
-      <tspan x="15" dy="0">I am just a guy experimenting differnt things.</tspan>
-      <tspan x="15" dy="26">Exploring Different Domains and building things from scratch.</tspan>
-      <tspan x="15" dy="26">focused on creating more oppurtunities and impact</tspan>
-      <tspan x="15" dy="26">with my ventures and products and solving real world problems.</tspan>
+    <polygon points="0,0 505,-5 495,144 -10,149" class="box-border" />
+    <text x="12" y="23" class="body-text">
+      <tspan x="12" dy="0">Just a curious person exploring different domains,</tspan>
+      <tspan x="12" dy="21">experimenting with ideas, and building things from scratch.</tspan>
+      <tspan x="12" dy="21">I enjoy learning, creating products, and turning ideas</tspan>
+      <tspan x="12" dy="21">into something real. Always looking to discover new</tspan>
+      <tspan x="12" dy="21">possibilities, create opportunities, solve real-world</tspan>
+      <tspan x="12" dy="21">problems, and make a meaningful impact along the way.</tspan>
     </text>
   </g>
 
   <!-- Interests Section -->
-  <g transform="translate(50, 320)">
+  <g transform="translate(50, 336)">
     <!-- Header background block -->
     <rect x="-10" y="-30" width="180" height="38" fill="#000000" transform="skewX(-15)" />
     <text x="0" y="-2" class="subtitle">CORE FOCUS</text>
