@@ -9,7 +9,7 @@
       .comic-title-shadow-cyan { font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', Impact, sans-serif; font-size: 44px; font-weight: 900; fill: #00FFFF; text-transform: uppercase; letter-spacing: 1px; animation: glitch-anim-1 2s infinite linear alternate-reverse; mix-blend-mode: screen; }
       .comic-title-shadow-red { font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', Impact, sans-serif; font-size: 44px; font-weight: 900; fill: #E23636; text-transform: uppercase; letter-spacing: 1px; animation: glitch-anim-2 3s infinite linear alternate-reverse; mix-blend-mode: screen; }
       
-      .body-text { font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', sans-serif; font-size: 13.5px; font-weight: 700; fill: #000000; }
+      .body-text { font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', sans-serif; font-size: 14.5px; font-weight: 700; fill: #000000; }
       
       .subtitle { font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', Impact, sans-serif; font-size: 26px; font-weight: 800; fill: #FFFFFF; text-transform: uppercase; letter-spacing: 2px; }
       .pill-text { font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; text-transform: uppercase; letter-spacing: 1px; }
@@ -98,11 +98,11 @@
     <polygon points="0,0 505,-5 495,144 -10,149" class="box-border" />
     <text x="12" y="23" class="body-text">
       <tspan x="12" dy="0">Just a curious person exploring different domains,</tspan>
-      <tspan x="12" dy="21">experimenting with ideas, and building things from scratch.</tspan>
-      <tspan x="12" dy="21">I enjoy learning, creating products, and turning ideas</tspan>
-      <tspan x="12" dy="21">into something real. Always looking to discover new</tspan>
-      <tspan x="12" dy="21">possibilities, create opportunities, solve real-world</tspan>
-      <tspan x="12" dy="21">problems, and make a meaningful impact along the way.</tspan>
+      <tspan x="12" dy="21.5">experimenting with ideas, and building things from scratch.</tspan>
+      <tspan x="12" dy="21.5">I enjoy learning, creating products, and turning ideas</tspan>
+      <tspan x="12" dy="21.5">into something real. Always looking to discover new</tspan>
+      <tspan x="12" dy="21.5">possibilities, create opportunities, solve real-world</tspan>
+      <tspan x="12" dy="21.5">problems, and make a meaningful impact along the way.</tspan>
     </text>
   </g>
 
